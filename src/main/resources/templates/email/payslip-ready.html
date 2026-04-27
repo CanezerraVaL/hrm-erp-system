@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payslip Available - HRM ERP</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: #ffffff;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 600;
+        }
+        .content {
+            padding: 30px;
+            color: #333333;
+            line-height: 1.6;
+        }
+        .greeting {
+            font-size: 18px;
+            font-weight: 600;
+            color: #11998e;
+            margin-bottom: 15px;
+        }
+        .info-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid #11998e;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .info-box p {
+            margin: 8px 0;
+            font-size: 14px;
+        }
+        .info-box strong {
+            color: #11998e;
+        }
+        .download-section {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #f0fdf4;
+            border-radius: 8px;
+        }
+        .btn-download {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #11998e;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .btn-download:hover {
+            background-color: #0e8c82;
+        }
+        .footer {
+            background-color: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #666666;
+            border-top: 1px solid #e0e0e0;
+        }
+        .secure-badge {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .secure-badge span {
+            display: inline-block;
+            padding: 5px 15px;
+            background-color: #e8f5e9;
+            color: #11998e;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">
+            <h1>📄 Payslip Available</h1>
+        </div>
+        <div class="content">
+            <p class="greeting" th:text="'Hello, ' + ${employeeName} + '!'">Hello, Employee!</p>
+            
+            <p>Your payslip for the following period is now available for download:</p>
+            
+            <div class="info-box">
+                <p><strong>Pay Period:</strong> <span th:text="${month} + ' ' + ${year}">Month Year</span></p>
+                <p><strong>Generated:</strong> <span th:text="${generatedAt}">N/A</span></p>
+                <p><strong>Status:</strong> Ready for Download</p>
+            </div>
+            
+            <div class="secure-badge">
+                <span>🔒 Secure & Confidential</span>
+            </div>
+            
+            <div class="download-section">
+                <p style="margin-bottom: 15px; color: #666666;">Click the button below to download your payslip:</p>
+                <a href="#" class="btn-download">📥 Download Payslip</a>
+            </div>
+            
+            <p style="font-size: 13px; color: #666666; margin-top: 20px;">
+                <strong>Note:</strong> If you have any questions about your payslip, please contact the HR or Payroll department.
+            </p>
+        </div>
+        <div class="footer">
+            <p>© 2026 HRM ERP System. All rights reserved.</p>
+            <p>This is an automated notification. Please do not reply to this email.</p>
+        </div>
+    </div>
+</body>
+</html>
