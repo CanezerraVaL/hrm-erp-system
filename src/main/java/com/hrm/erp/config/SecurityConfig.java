@@ -52,6 +52,9 @@ public class SecurityConfig {
                 
                 // ✅ Actuator Endpoints
                 .requestMatchers("/actuator/**").permitAll()
+
+                // ✅ Robotics Endpoints (Permit All for Demo)
+                .requestMatchers("/robotics/**").permitAll()
                 
                 // ✅ Static Resources & Favicon
                 .requestMatchers("/", "/index.html", "/static/**", "/public/**", "/favicon.ico").permitAll()

@@ -11,6 +11,8 @@ C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\module
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\leave\dto\ApproveLeaveRequestDTO.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\common\exception\GlobalExceptionHandler.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\common\constants\RoleConstants.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\fusion\FusionAlgorithm.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\domain\SensorData.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\audit\repository\AuditLogRepository.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\document\repository\DocumentRepository.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\domain\WorkflowDefinition.java
@@ -23,7 +25,9 @@ C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\module
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\employee\domain\Designation.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\leave\repository\LeaveBalanceRepository.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\common\exception\ErrorCode.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\service\SensorFusionMiddleware.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\service\ApprovalService.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\domain\IMUData.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\common\constants\AppConstants.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\notification\domain\NotificationLog.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\employee\repository\EmployeeSequenceRepository.java
@@ -33,9 +37,12 @@ C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\module
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\role\repository\RoleRepository.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\config\AuditConfig.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\employmenthistory\controller\EmploymentHistoryController.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\domain\Quaternion.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\domain\FusedState.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\salary\controller\PayrollController.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\dto\ApprovalRequestDto.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\audit\annotation\AuditLog.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\sensor\Sensor.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\notification\controller\NotificationController.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\service\WorkflowService.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\common\dto\EmployeeDTOs.java
@@ -61,6 +68,7 @@ C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\common
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\HrmErpApplication.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\leave\controller\LeaveController.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\payroll\domain\PayrollJobLog.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\controller\RoboticsController.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\common\utils\JwtUtils.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\leave\domain\LeaveBalance.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\shift\dto\EmployeeShiftAssignmentRequest.java
@@ -74,6 +82,7 @@ C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\module
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\employmenthistory\repository\HistoryRepository.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\document\service\DocumentServiceImpl.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\common\utils\PdfGeneratorUtil.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\sensor\MockGPSSensor.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\controller\WorkflowController.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\attendance\domain\AttendanceStatus.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\leave\repository\LeaveRequestRepository.java
@@ -89,9 +98,11 @@ C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\module
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\repository\WorkflowInstanceRepository.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\payroll\repository\PayrollJobLogRepository.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\domain\WorkflowInstance.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\domain\GPSData.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\employee\domain\Department.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\audit\entity\AuditLog.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\document\config\StorageProperties.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\sensor\MockIMUSensor.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\notification\dto\NotificationDto.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\leave\repository\LeaveTypeRepository.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\config\SwaggerConfig.java
@@ -111,12 +122,14 @@ C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\module
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\enums\WorkflowStatus.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\employee\controller\EmployeeController.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\leave\domain\LeaveRequest.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\domain\Vector3D.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\auth\controller\AuthController.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\common\dto\AuthResponse.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\domain\ApprovalHistory.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\auth\service\AuthenticationService.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\audit\aspect\AuditAspect.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\employee\dto\EmployeeDTO.java
+C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\robotics\fusion\SimpleKalmanFilter.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\audit\service\AuditLogService.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\workflow\enums\ApprovalStatus.java
 C:\Users\Administrator\Downloads\hrm-erp-system\src\main\java\com\hrm\erp\modules\salary\repository\PayrollSlipRepository.java
